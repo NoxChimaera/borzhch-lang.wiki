@@ -1,0 +1,132 @@
+= Арифметические операции. Возведение в степень =
+{{{
+#!java
+
+procedure main(string argv[]) {
+    int foo = 42 ** 2;
+    print foo;
+}
+
+}}}
+
+= Вызов функций. Факториал =
+{{{
+#!java
+
+function int factorial(int n) {
+    int res = 1;
+    for (int i = 2; i <= n; i = i + 1) {
+        res = res * i;
+    }
+    return res;
+}
+
+// Calculates factorial of 5
+procedure main(string argv[]) {
+    int res = factorial(5);
+    print res;
+}
+}}}
+
+= Структуры =
+{{{
+#!java
+
+struct Message {
+    int statusCode;
+    string message;
+}
+
+// Print data from object
+procedure main(string argv[]) {
+    Message msg = new Message;
+    msg.statusCode = 200;
+    msg.message = "OK";
+    
+    print msg.statusCode;
+    print msg.message;
+}
+
+}}}
+
+= Приведение типов =
+{{{
+#!java
+
+procedure main(string argv[]) {
+    int foo = 42 + 31.4 / 10;
+    print 'It will be 45, really!';
+    print foo;
+}
+}}}
+
+= Массивы. Массив строк =
+{{{
+#!java
+
+// String array and iterating through it
+procedure main(string argv[]) {
+    string books[] = new string[3];
+    books[0] = "War of the World";
+    books[1] = 'The Witcher';
+    books[2] = "Hitchhiker's Guide to Galaxy";
+    
+    for (int i = 0; i < 3; i = i + 1) {
+        print books[i];
+    }
+}
+}}}
+
+= Попытка в юникод =
+{{{
+#!java
+
+// Change codepage (chcp) to 65001 (utf-8 in Windows Shell)
+procedure main(string argv[]) {
+    print "I can support Юникод!!!";
+}
+}}}
+
+= Структуры, вложенные объекты =
+{{{
+#!java
+
+struct Value {
+    string msg;
+}
+
+struct Node {
+    Value value;
+}
+
+procedure main(string[] argv) {
+    Node n = new Node;
+    Value v = new Value;
+    n.value = v;
+    n.value.msg = "Foobar";
+    print n.value.msg;
+}
+
+}}}
+
+= Имитация двумерных массивов, обращение к вложенным элементам объекта =
+{{{
+#!java
+
+struct Dim {
+    int b[];
+}
+struct Arr {
+    Dim a[];
+}
+
+procedure main(string argv[]) {
+    Arr foo = new Arr;
+    foo.a = new Dim[13];
+    foo.a[0] = new Dim;
+    foo.a[0].b = new int[42];
+    foo.a[0].b[0] = 42;
+    foo.a[0].b[0] = foo.a[0].b[0];
+    print foo.a[0].b[0];
+}
+}}}
