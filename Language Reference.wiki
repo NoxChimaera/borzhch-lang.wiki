@@ -32,7 +32,7 @@ procedure sayHi() {
 === Встроенные методы ===
 {{{
 #!java
-procedure print(type value);
+procedure print(type value); //вызов: print value;
 }}}
 
 == Пользовательские типы ==
