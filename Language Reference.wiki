@@ -11,6 +11,24 @@
 type Id [] = new type[ int ]
 }}}
 
+== Функции ==
+=== Методы ===
+{{{
+#!java
+function bool anybodyHome() {
+    /* Some complex echo logic. */
+    return false;
+}
+}}}
+
+=== Процедуры ===
+{{{
+#!java
+procedure sayHi() {
+    print 'Hi!';
+}
+}}}
+
 == Пользовательские типы ==
 === Структуры ===
 Синтаксис объявления структур:
@@ -22,5 +40,18 @@ struct Message {
 }
 }}}
 
-= Конструкции =
+=== Классы ===
+{{{
+#!java
+class PokemonCounter {
+    int count;
+    function int getCount() {
+        return count;
+    }
+
+    procedure imAwesome() {
+        print "You are awesome!";
+    }
+}
+}}}
 == Your title here... ==
