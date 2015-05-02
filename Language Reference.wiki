@@ -29,6 +29,12 @@ procedure sayHi() {
 }
 }}}
 
+=== Встроенные методы ===
+{{{
+#!java
+procedure print(type value);
+}}}
+
 == Пользовательские типы ==
 === Структуры ===
 Синтаксис объявления структур:
@@ -54,4 +60,20 @@ class PokemonCounter {
     }
 }
 }}}
+
+= Инициализация структур и классов =
+{{{
+#!java
+Message msg = new Message;
+PokemonCounter ctr = new PokemonCounter;
+}}}
+
+= Вызов методов =
+{{{
+#!java
+ctr.imAwesome();
+bool somebodyHome = anybodyHome();
+print somebodyHome;
+}}}
+
 == Your title here... ==
