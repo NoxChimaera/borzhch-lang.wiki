@@ -68,10 +68,21 @@ Message msg = new Message;
 PokemonCounter ctr = new PokemonCounter;
 }}}
 
+== Обращение к полям ==
+{{{
+#!java
+msg.statusCode = 0;
+msg.message = "All your base are belong to us.";
+
+ctr.count = 100;
+}}}
+
 = Вызов методов =
 {{{
 #!java
 ctr.imAwesome();
+print ctr.getCount();
+
 bool somebodyHome = anybodyHome();
 print somebodyHome;
 }}}
