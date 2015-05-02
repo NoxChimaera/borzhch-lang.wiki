@@ -15,9 +15,9 @@ type Id [] = new type[ int ]
 === Методы ===
 {{{
 #!java
-function bool anybodyHome() {
-    /* Some complex echo logic. */
-    return false;
+function type anybodyHome(type value1, type value2) { //Сколько угодно аргументов
+    /* Some complex logic. */
+    return value; //типа type
 }
 }}}
 
