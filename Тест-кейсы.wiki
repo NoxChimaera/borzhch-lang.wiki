@@ -193,6 +193,12 @@ procedure main(string argv[]) {
     print foo;
 }
 }}}
+{{{
+#!java
+procedure main(string argv[]) {
+    string str = |string 777|;
+}
+}}}
 
 === Попытка в юникод ===
 
