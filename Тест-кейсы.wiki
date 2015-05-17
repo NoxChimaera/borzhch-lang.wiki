@@ -77,7 +77,6 @@ procedure main(string argv[]){
 
 === Условный оператор ===
 
-//Не проходит.//
 {{{
 #!java
 procedure main(string argv[]){
