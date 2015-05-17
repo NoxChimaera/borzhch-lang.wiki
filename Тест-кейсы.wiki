@@ -173,7 +173,6 @@ procedure main(string argv[]){
 
 === Возведение в степень ===
 
-//Не проходит.//
 {{{
 #!java
 procedure main(string argv[]) {
