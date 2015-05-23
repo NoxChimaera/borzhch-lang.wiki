@@ -8,4 +8,4 @@ $ git clone https://VoidSchemer@bitbucket.org/VoidSchemer/borzhch.git/wiki
 
 Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
 
-[browse](https://bitbucket.org/VoidSchemer/borzhch/wiki/browse/)
+[Навигация](https://bitbucket.org/VoidSchemer/borzhch/wiki/browse/)
