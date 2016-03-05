@@ -18,4 +18,4 @@ Borzhch - простой язык программирования, компил
 * `-reduction` - оптимизация (снижение стоимости и алгебраические тождества).
 
 # Информация
-[Wiki@BitBucket](https://bitbucket.org/VoidSchemer/borzhch/wiki/browse/)
+* [Wiki@BitBucket](https://bitbucket.org/VoidSchemer/borzhch/wiki/browse/)
