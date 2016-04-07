@@ -1,11 +1,21 @@
-# Welcome
+# Borzhch
+Borzhch - простой язык программирования, компилируемый в Java-байткод.
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+# Сборка
+Генерация классов лексера и парсера (требуются JFlex и Byacc/J): 
+* (Windows) Запустить `make.bat`
+* Сгенерировать файлы вручную (borzhch.flex - лексер, borzhch.y - парсер)
+Сборка с помощью Ant: `ant compile jar`
 
-```
-$ git clone https://VoidSchemer@bitbucket.org/VoidSchemer/borzhch.git/wiki
-```
+# Запуск
+Запуск из командной строки - `java -jar edu.borzhch.jar <файлы> <параметры>`
+Результатом работы компилятора будут class-файлы в директории jarbuild, рядом с имполняемым файлом.
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+Параметры запуска:
+* `-dparser` - вывод отладочной информации синтаксического анализатора,
+* `-dtree` - вывод абстрактного синтаксического дерева,
+* `-folding` - оптимизация (свёртка констант),
+* `-reduction` - оптимизация (снижение стоимости и алгебраические тождества).
 
-[Навигация](https://bitbucket.org/VoidSchemer/borzhch/wiki/browse/)
+# Информация
+* [Wiki@BitBucket](https://bitbucket.org/VoidSchemer/borzhch/wiki/browse/)
